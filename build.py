@@ -21,6 +21,14 @@ OUT = ROOT / "docs"
 
 REPO_URL = "https://github.com/linguatron/vector"
 SITE_TITLE = "Вектор"
+
+# Google Tag (контейнер GTM), вставляется в <head> каждой страницы
+GOOGLE_TAG = """<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WGSHM7MJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>"""
 TAGLINE = "Куда направить усилия сверхинтеллекта, чтобы принести человечеству пользу"
 
 SLUGS = {1: "health", 2: "science", 3: "energy", 4: "food", 5: "education", 6: "development",
@@ -176,6 +184,7 @@ def page(*, title, desc, body, rel, hue=None, active="", extra_head=""):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+{GOOGLE_TAG}
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <meta property="og:title" content="{esc(title)}">
