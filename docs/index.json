@@ -1,0 +1,378 @@
+[
+ {
+  "num": 1,
+  "title": "Здоровье и биология",
+  "url": "directions/01-health.html",
+  "projects": [
+   {
+    "name": "Виртуальная клетка и цифровой двойник организма",
+    "id": "virtualnaya-kletka-i-cifrovoy-dvoynik-organizma"
+   },
+   {
+    "name": "Конвейер для редких болезней",
+    "id": "konveyer-dlya-redkih-bolezney"
+   },
+   {
+    "name": "Нейродегенерация",
+    "id": "neyrodegeneraciya"
+   },
+   {
+    "name": "Онкология",
+    "id": "onkologiya"
+   },
+   {
+    "name": "Старение как болезнь",
+    "id": "starenie-kak-bolezn"
+   },
+   {
+    "name": "Антибиотики нового класса",
+    "id": "antibiotiki-novogo-klassa"
+   },
+   {
+    "name": "Автоматизация клинических испытаний",
+    "id": "avtomatizaciya-klinicheskih-ispytaniy"
+   },
+   {
+    "name": "Диагностика без врача",
+    "id": "diagnostika-bez-vracha"
+   },
+   {
+    "name": "Психическое здоровье",
+    "id": "psihicheskoe-zdorove"
+   },
+   {
+    "name": "Надзор за эпидемиями",
+    "id": "nadzor-za-epidemiyami"
+   }
+  ]
+ },
+ {
+  "num": 2,
+  "title": "Фундаментальная наука",
+  "url": "directions/02-science.html",
+  "projects": [
+   {
+    "name": "Математика",
+    "id": "matematika"
+   },
+   {
+    "name": "Физика",
+    "id": "fizika"
+   },
+   {
+    "name": "Химия",
+    "id": "himiya"
+   },
+   {
+    "name": "Проверка воспроизводимости",
+    "id": "proverka-vosproizvodimosti"
+   },
+   {
+    "name": "Карта незнания",
+    "id": "karta-neznaniya"
+   },
+   {
+    "name": "Автоматическая лаборатория",
+    "id": "avtomaticheskaya-laboratoriya"
+   }
+  ]
+ },
+ {
+  "num": 3,
+  "title": "Энергия и климат",
+  "url": "directions/03-energy.html",
+  "projects": [
+   {
+    "name": "Термоядерный синтез",
+    "id": "termoyadernyy-sintez"
+   },
+   {
+    "name": "Накопители энергии",
+    "id": "nakopiteli-energii"
+   },
+   {
+    "name": "Геотермальная энергия везде",
+    "id": "geotermalnaya-energiya-vezde"
+   },
+   {
+    "name": "Умные сети",
+    "id": "umnye-seti"
+   },
+   {
+    "name": "Удаление CO₂ из атмосферы",
+    "id": "udalenie-co-iz-atmosfery"
+   },
+   {
+    "name": "Климатические модели высокого разрешения",
+    "id": "klimaticheskie-modeli-vysokogo-razresheniya"
+   },
+   {
+    "name": "Декарбонизация промышленности",
+    "id": "dekarbonizaciya-promyshlennosti"
+   }
+  ]
+ },
+ {
+  "num": 4,
+  "title": "Еда, вода, сельское хозяйство",
+  "url": "directions/04-food.html",
+  "projects": [
+   {
+    "name": "Культуры для нового климата",
+    "id": "kultury-dlya-novogo-klimata"
+   },
+   {
+    "name": "Азотфиксация без заводов",
+    "id": "azotfiksaciya-bez-zavodov"
+   },
+   {
+    "name": "Точное земледелие для мелких фермеров",
+    "id": "tochnoe-zemledelie-dlya-melkih-fermerov"
+   },
+   {
+    "name": "Дешёвое опреснение и очистка воды",
+    "id": "deshevoe-opresnenie-i-ochistka-vody"
+   },
+   {
+    "name": "Сокращение потерь еды",
+    "id": "sokraschenie-poter-edy"
+   },
+   {
+    "name": "Белок без животноводства",
+    "id": "belok-bez-zhivotnovodstva"
+   }
+  ]
+ },
+ {
+  "num": 5,
+  "title": "Образование и знание",
+  "url": "directions/05-education.html",
+  "projects": [
+   {
+    "name": "Личный наставник каждому",
+    "id": "lichnyy-nastavnik-kazhdomu"
+   },
+   {
+    "name": "Все знания на всех языках",
+    "id": "vse-znaniya-na-vseh-yazykah"
+   },
+   {
+    "name": "Объяснение любой темы на любом уровне",
+    "id": "obyasnenie-lyuboy-temy-na-lyubom-urovne"
+   },
+   {
+    "name": "Переобучение взрослых",
+    "id": "pereobuchenie-vzroslyh"
+   },
+   {
+    "name": "Открытые учебники, которые обновляются",
+    "id": "otkrytye-uchebniki-kotorye-obnovlyayutsya"
+   }
+  ]
+ },
+ {
+  "num": 6,
+  "title": "Бедность и развитие",
+  "url": "directions/06-development.html",
+  "projects": [
+   {
+    "name": "Планирование инфраструктуры",
+    "id": "planirovanie-infrastruktury"
+   },
+   {
+    "name": "Юридическая помощь бесплатно",
+    "id": "yuridicheskaya-pomosch-besplatno"
+   },
+   {
+    "name": "Переводчик для всех языков",
+    "id": "perevodchik-dlya-vseh-yazykov"
+   },
+   {
+    "name": "Упрощение бюрократии",
+    "id": "uproschenie-byurokratii"
+   },
+   {
+    "name": "Финансовая инклюзия",
+    "id": "finansovaya-inklyuziya"
+   },
+   {
+    "name": "Экономические модели для бедных стран",
+    "id": "ekonomicheskie-modeli-dlya-bednyh-stran"
+   }
+  ]
+ },
+ {
+  "num": 7,
+  "title": "Управление, институты, право",
+  "url": "directions/07-governance.html",
+  "projects": [
+   {
+    "name": "Законы на человеческом языке",
+    "id": "zakony-na-chelovecheskom-yazyke"
+   },
+   {
+    "name": "Обнаружение коррупции",
+    "id": "obnaruzhenie-korrupcii"
+   },
+   {
+    "name": "Симуляция последствий политик",
+    "id": "simulyaciya-posledstviy-politik"
+   },
+   {
+    "name": "Помощь гражданским собраниям",
+    "id": "pomosch-grazhdanskim-sobraniyam"
+   },
+   {
+    "name": "Ускорение рутинных судебных дел",
+    "id": "uskorenie-rutinnyh-sudebnyh-del"
+   },
+   {
+    "name": "Прозрачность бюджетов",
+    "id": "prozrachnost-byudzhetov"
+   }
+  ]
+ },
+ {
+  "num": 8,
+  "title": "Безопасность ИИ и информационная среда",
+  "url": "directions/08-ai-safety.html",
+  "projects": [
+   {
+    "name": "Интерпретируемость",
+    "id": "interpretiruemost"
+   },
+   {
+    "name": "Проверяемые гарантии поведения",
+    "id": "proveryaemye-garantii-povedeniya"
+   },
+   {
+    "name": "Оценка опасных способностей",
+    "id": "ocenka-opasnyh-sposobnostey"
+   },
+   {
+    "name": "Происхождение контента",
+    "id": "proishozhdenie-kontenta"
+   },
+   {
+    "name": "Проверка фактов в масштабе",
+    "id": "proverka-faktov-v-masshtabe"
+   },
+   {
+    "name": "Безопасность критической инфраструктуры",
+    "id": "bezopasnost-kriticheskoy-infrastruktury"
+   },
+   {
+    "name": "Биобезопасность",
+    "id": "biobezopasnost"
+   }
+  ]
+ },
+ {
+  "num": 9,
+  "title": "Инженерия и инфраструктура",
+  "url": "directions/09-engineering.html",
+  "projects": [
+   {
+    "name": "Формально верифицированное ПО",
+    "id": "formalno-verificirovannoe-po"
+   },
+   {
+    "name": "Цифровые двойники городов",
+    "id": "cifrovye-dvoyniki-gorodov"
+   },
+   {
+    "name": "Дешёвое жильё",
+    "id": "deshevoe-zhile"
+   },
+   {
+    "name": "Устойчивость к катастрофам",
+    "id": "ustoychivost-k-katastrofam"
+   },
+   {
+    "name": "Логистика без потерь",
+    "id": "logistika-bez-poter"
+   },
+   {
+    "name": "Ремонт вместо замены",
+    "id": "remont-vmesto-zameny"
+   }
+  ]
+ },
+ {
+  "num": 10,
+  "title": "Экология и биоразнообразие",
+  "url": "directions/10-ecology.html",
+  "projects": [
+   {
+    "name": "Мониторинг экосистем",
+    "id": "monitoring-ekosistem"
+   },
+   {
+    "name": "Борьба с браконьерством и незаконной вырубкой",
+    "id": "borba-s-brakonerstvom-i-nezakonnoy-vyrubkoy"
+   },
+   {
+    "name": "Восстановление",
+    "id": "vosstanovlenie"
+   },
+   {
+    "name": "Расшифровка коммуникации животных",
+    "id": "rasshifrovka-kommunikacii-zhivotnyh"
+   },
+   {
+    "name": "Загрязнение",
+    "id": "zagryaznenie"
+   }
+  ]
+ },
+ {
+  "num": 11,
+  "title": "Космос и долгосрочные угрозы",
+  "url": "directions/11-space.html",
+  "projects": [
+   {
+    "name": "Защита от астероидов",
+    "id": "zaschita-ot-asteroidov"
+   },
+   {
+    "name": "Космическая погода",
+    "id": "kosmicheskaya-pogoda"
+   },
+   {
+    "name": "Сверхвулканы и другие редкие катастрофы",
+    "id": "sverhvulkany-i-drugie-redkie-katastrofy"
+   },
+   {
+    "name": "Ресурсы вне Земли",
+    "id": "resursy-vne-zemli"
+   }
+  ]
+ },
+ {
+  "num": 12,
+  "title": "Общество, психология, смысл",
+  "url": "directions/12-society.html",
+  "projects": [
+   {
+    "name": "Одиночество",
+    "id": "odinochestvo"
+   },
+   {
+    "name": "Разрешение конфликтов",
+    "id": "razreshenie-konfliktov"
+   },
+   {
+    "name": "Сохранение языков и культур",
+    "id": "sohranenie-yazykov-i-kultur"
+   },
+   {
+    "name": "Доступ к искусству и творчеству",
+    "id": "dostup-k-iskusstvu-i-tvorchestvu"
+   },
+   {
+    "name": "Осмысленная работа после автоматизации",
+    "id": "osmyslennaya-rabota-posle-avtomatizacii"
+   }
+  ]
+ }
+]
