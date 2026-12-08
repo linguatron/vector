@@ -19,7 +19,7 @@ SRC_DIRS = ROOT / "направления"
 SITE = ROOT / "site"
 OUT = ROOT / "docs"
 
-REPO_URL = "https://github.com/gkirillpopov/vector"
+REPO_URL = "https://github.com/linguatron/vector"
 SITE_TITLE = "Вектор"
 TAGLINE = "Куда направить усилия сверхинтеллекта, чтобы принести человечеству пользу"
 
